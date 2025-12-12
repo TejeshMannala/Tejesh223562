@@ -1,3 +1,109 @@
+/* Full page background */
 .App {
-  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #87a8ff, #dbe5ff);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Form container */
+.App > div {
+  background: #ffffff;
+  padding: 35px 45px;
+  border-radius: 20px;
+  width: 390px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Label styling */
+label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2c2c2c;
+}
+
+/* Input box styling */
+input[type="name"],
+input[type="age"],
+input[type="tel"],
+input[type="Email"],
+input[type="password"] {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #bdbdbd;
+  background: #fafafa;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Focus effect */
+input:focus {
+  border-color: #4c6fff;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(76, 111, 255, 0.4);
+}
+
+/* Gender in single line with inline-block */
+form > div:nth-child(4) {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+form > div:nth-child(4) label {
+  display: inline-block;
+  margin: 0;
+}
+
+form > div:nth-child(4) input[type="radio"] {
+  transform: scale(1.2);
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+/* Each form row spacing */
+form > div {
+  margin-bottom: 18px;
+}
+
+/* Smooth intro animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Submit Button Styling */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4c6fff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+  display: block;
+}
+
+/* Center hover effect */
+button:hover {
+  background: #354fcc;
+  transform: scale(1.03);
 }

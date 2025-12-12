@@ -17,18 +17,16 @@ function App() {
         </div>
         <div>
           <label>Age</label>
-           <input type='age' required></input>
-        </div>
-        <div>
-          <label>Gender:</label>
-           <input type='radio' id='male' name='gender'value="male"></input>
-        </div>
-        
-        <div>
-          <label>Gender:</label>
-           <input type='radio' id='female' name='gender'value="female"></input>
-        </div>        <div>
-          <label>Mobile No</label>
+           <input type='number' required></input>
+        </div><div>
+        <label>Gender:</label>
+        <input type='radio' id='male' name='gender' value="male" />
+        <label htmlFor="male">Male</label>
+        <input type='radio' id='female' name='gender' value="female" />
+        <label htmlFor="female">Female</label>
+      </div>
+      <div>
+     <label>Mobile No</label>
            <input type='tel' required></input>
         </div>
         <div>
@@ -39,6 +37,10 @@ function App() {
           <label>Password</label>
            <input type='password' required></input>
         </div>
+        <div>
+          <button>Submit</button>
+          
+         </div>
          
       </form>
      </div>
